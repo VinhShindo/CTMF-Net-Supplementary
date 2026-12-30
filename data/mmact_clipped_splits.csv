@@ -1,0 +1,7 @@
+protocol,rgb_skeleton_train,rgb_skeleton_val,imu_train,imu_val
+x_scene,12793,5027,3143,1207
+x_view,17674,3500,5240,3439
+x_sub_scene,22029,5498,6895,1784
+x_sub_view,22019,5508,4164,4515
+x_session_scene,22012,5515,6910,1769
+x_session_view,22015,5512,4549,4130

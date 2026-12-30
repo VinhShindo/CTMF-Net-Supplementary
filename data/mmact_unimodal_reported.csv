@@ -1,0 +1,4 @@
+modality,model,accuracy_mean,accuracy_sd,macro_f1_mean,macro_f1_sd,weighted_f1_mean,weighted_f1_sd
+RGB,MC3-18,78.95,0.51,71.77,0.38,78.52,0.46
+Skeleton,CTR-GCN Head,82.69,0.42,78.35,0.20,82.65,0.33
+IMU,TCN,61.20,3.66,62.06,2.62,62.46,4.08

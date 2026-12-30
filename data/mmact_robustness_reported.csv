@@ -1,0 +1,8 @@
+condition,base,base_md
+clean,75.19,76.87
+rgb_noise,75.18,76.89
+skeleton_noise,75.10,76.66
+imu_noise,75.10,76.80
+rgb_missing,68.32,76.28
+skeleton_missing,3.28,61.46
+imu_missing,27.16,62.92

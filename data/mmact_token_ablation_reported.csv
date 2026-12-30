@@ -1,0 +1,17 @@
+study,variant,acc_pct,macro_f1_pct,weighted_f1_pct
+Interaction,None,80.75,71.30,79.64
+Interaction,Temporal only,81.85,73.32,80.65
+Interaction,Modality only,80.99,72.44,80.27
+Interaction,Both,81.77,73.59,80.98
+Temporal,Self-attention,81.77,73.59,80.98
+Temporal,Causal attention,81.99,73.65,81.16
+Temporal,Local attention,81.21,71.97,80.13
+Temporal,Causal convolution,81.68,74.04,80.99
+Modality,Self-attention,81.77,73.59,80.98
+Modality,Cross-attention,81.86,73.62,81.08
+Modality,Scalar gate,81.86,73.24,80.82
+Aggregation,Concatenation,81.19,72.38,80.24
+Aggregation,CTMF-Net (Ours),81.92,74.73,81.42
+Aggregation,Global weights,81.94,73.62,81.09
+Aggregation,Feature gate,81.75,73.85,81.03
+Aggregation,Quality gate,81.72,73.46,81.00

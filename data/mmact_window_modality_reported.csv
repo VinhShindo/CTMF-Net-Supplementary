@@ -1,0 +1,7 @@
+modality,accuracy_pct,macro_f1_pct,weighted_f1_pct
+RGB,78.95,71.77,78.52
+Skeleton,83.04,78.42,82.92
+IMU,57.81,60.39,58.62
+RGB + Skeleton,83.25,76.35,82.62
+RGB + IMU,81.35,72.26,80.21
+RGB + Skeleton + IMU (Base),83.45,75.19,82.46
